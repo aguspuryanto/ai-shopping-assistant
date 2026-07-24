@@ -1,0 +1,6 @@
+{
+  "name": "DXN Intelligence Core",
+  "description": "DXN Intelligence Core Login Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
